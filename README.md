@@ -1,6 +1,6 @@
 # ShipIt
 
-**Turns a week of Reddit complaints into scored business ideas, with a plan to win the first customer.** Built by [Teodor Cotovanu](https://theosux.github.io/) and [Iustin Epanu](https://github.com/Iustin-Epanu) for the "first 1,000 RON without a job" MVP challenge.
+**Turns a week of Reddit complaints into scored business ideas, with a plan to win the first customer.** Built by [Teodor Cotovanu](https://teodorcotovanu.github.io/) and [Iustin Epanu](https://github.com/Iustin-Epanu) for the "first 1,000 RON without a job" MVP challenge.
 
 Pick a subreddit, in English or Romanian. ShipIt reads the week's top threads, finds problems people would pay to solve, scores each idea from 0 to 10 and writes the outreach plan.
 
